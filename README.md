@@ -30,7 +30,7 @@ block for algorithms such as topological sort and cycle detection.
 ## Project Structure
 
 ```
-Red-Black-Tree-with-DFS-Timestamps/
+red-black-tree-dfs/
 ├── rbtree.h        # Class declaration (+ RB-invariant verification API)
 ├── rbtree.cpp      # Implementation (library, no main)
 ├── main.cpp        # CLI application (reads input.txt from args)
